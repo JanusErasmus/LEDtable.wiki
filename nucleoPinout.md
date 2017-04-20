@@ -19,5 +19,5 @@ Here is a list of the connections currently configured on the development board
 | PC5 WS2812 string6   | -               | 6                |
 | PC6 WS2812 string7   | -               | 4                |
 | PC7 WS2812 string8   | -               | 19               |
-| 5VDC                 | -               | -                |
+| 5VDC                 | 18              | -                |
 | GND                  | -               | 20               |
