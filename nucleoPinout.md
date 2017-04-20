@@ -1,6 +1,6 @@
 # STM32F411 Nucleo-64 Pin-out
 Here is a list of the connections currently configured on the development board
-```
+```C
 | Description          | CN7 (Nucleo-64) | CN6 (Arduino) | CN8 (Arduino) | CN5 (Arduino) | CN9 (Arduino) | CN10 (Nucleo-64) |  
 |----------------------|:---------------:|:-------------:|:-------------:|:-------------:|:-------------:|:----------------:|
 | PB3 SPI1_SCK  BLE    | -               | -             | -             | -             | 4             | 31               |
